@@ -1,4 +1,4 @@
-package com.finxd.sinkingitems;
+package com.finxd.floatingitems;
 
 import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.common.MinecraftForge;
@@ -6,17 +6,16 @@ import net.minecraftforge.event.server.ServerStartingEvent;
 import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod;
-import net.minecraftforge.fml.config.ModConfig;
 import net.minecraftforge.fml.event.lifecycle.FMLClientSetupEvent;
 import net.minecraftforge.fml.event.lifecycle.FMLCommonSetupEvent;
 import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
 
-@Mod(SinkingItems.MODID)
-public class SinkingItems
+@Mod(FloatingItems.MODID)
+public class FloatingItems
 {
-    public static final String MODID = "sinkingitems";
+    public static final String MODID = "floatingitems";
 
-    public SinkingItems()
+    public FloatingItems()
     {
         IEventBus modEventBus = FMLJavaModLoadingContext.get().getModEventBus();
         modEventBus.addListener(this::commonSetup);
